@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kanal tasting menu</title>
+<meta name="claude:search" content="Tasting menu page">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Seven courses at seven temperatures, from cold smoke to open flame to ice.">
+<meta name="theme-color" content="#3A0A14">
+<link rel="icon" href="media/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/imbue.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<script>(function(h){h.classList.add('js');try{if(sessionStorage.getItem('covered'))h.classList.add('is-covered')}catch(e){}})(document.documentElement)</script>
+</head>
+<body>
+<div id="splash" aria-hidden="true"></div>
+<noscript><style>#splash{display:none}</style><p class="noscript">Please turn on JavaScript to see this site with film, booking and motion. You can also call us or write to us at any time.</p></noscript>
+<main data-page="tasting" data-start="dark">
+<section class="top" data-hero data-tone="dark"><div class="top-media" data-glow="pour" data-fk=".22" data-spark="0" data-hx=".5" data-hy=".6"><canvas aria-hidden="true"></canvas><img class="" src="media/img/pour.webp" srcset="media/img/pour-s.webp 960w, media/img/pour.webp 2000w" sizes="100vw" alt="Gravy is poured from a small white jug over a plate at the table" fetchpriority=high decoding="async"></div>
+  <div class="top-copy"><h1 class="top-h" data-title>Tasting menu</h1><p class="top-p">Seven courses, seven temperatures. Scroll, and the room heats up.</p></div></section>
+<section class="heatup" data-heatup aria-label="The seven courses"><div class="heatup-stage"><p class="deg" aria-hidden="true"></p><div class="course-pl" aria-hidden="true"></div><ol class="course"></ol><div class="gauge"><span class="gauge-line"><i></i></span><ol></ol></div></div></section>
+<section class="price" data-tone="dark"><h2 data-lines>Bring an evening</h2><div class="price-l"></div></section>
+</main>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/SplitText.min.js"></script>
+<script src="vendor/CustomEase.min.js"></script>
+<script src="vendor/Draggable.min.js"></script>
+<script src="vendor/InertiaPlugin.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="brand.js"></script>
+<script src="content.js"></script>
+<script src="js/fire.js"></script>
+<script src="js/site.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/motion.js"></script>
+<script src="js/scenes.js"></script>
+<script src="js/pages.js"></script>
+<script src="js/reserve.js"></script>
+<script src="js/studio.js"></script>
+<script>App.boot();</script>
+</body>
+</html>

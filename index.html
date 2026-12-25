@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kanal, live-fire restaurant</title>
+<meta name="claude:search" content="A cinematic, animated website for a luxury live-fire restaurant. It opens with a real match being struck that lights the name, then the letters burn with film inside them and you fly through them into the kitchen. Menu, tasting menu, bar, private dining and table reservations with a floor plan. Restaurant website, restaurant landing page, table booking site template.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A live-fire restaurant in Mylapore, Chennai. See the menu, meet the fire and reserve a table.">
+<meta name="theme-color" content="#3A0A14">
+<link rel="icon" href="media/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/imbue.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<script>(function(h){h.classList.add('js');try{if(sessionStorage.getItem('covered'))h.classList.add('is-covered')}catch(e){}})(document.documentElement)</script>
+</head>
+<body>
+<div id="splash" aria-hidden="true"></div>
+<noscript><style>#splash{display:none}</style><p class="noscript">Please turn on JavaScript to see this site with film, booking and motion. You can also call us or write to us at any time.</p></noscript>
+<main data-page="index" data-start="dark">
+
+<section class="hero" data-hero data-tone="dark" aria-label="Welcome">
+  <div class="hero-stage">
+    <video class="hero-v" data-src="media/video/film.mp4" poster="media/video/film.jpg" data-src-m="media/video/film-m.mp4" data-poster-m="media/video/film-m.jpg" muted playsinline loop preload="none" aria-hidden="true" tabindex="-1" data-manual data-film></video>
+    <video class="hero-v" data-src="media/video/fire.mp4" poster="media/video/fire.jpg" muted playsinline loop preload="none" aria-hidden="true" tabindex="-1" data-manual data-fire></video>
+    <canvas class="hero-gl" aria-hidden="true"></canvas>
+    <h1 class="hero-name"><span data-b="name">Kanal</span></h1>
+    <div class="hero-foot">
+      <div class="hero-words"><p class="hero-line" data-b="tagline">Dinner, cooked by firelight.</p><p class="hero-intro" data-b="intro">Wood, smoke and a very long grill.</p></div>
+      <form class="ask-line" aria-label="Find a table" data-ask><span>A table for</span><span class="pick"><select name="g" aria-label="Guests"></select></span><span class="pick"><select name="d" aria-label="Day"></select></span><span>at</span><span class="pick"><select name="t" aria-label="Time"></select></span><button class="btn btn-fill" type="submit"><span>Find it</span></button></form>
+    </div>
+    <div class="say"><p class="say-text">We cook over wood. Tamarind for heat, coconut husk for smoke, and nobody in a hurry.</p><a class="btn" href="story.html"><span>Meet the fire</span></a></div>
+  </div>
+</section>
+
+<section class="wheel" data-wheel aria-label="Plates from the menu">
+  <div class="wheel-stage">
+    <p class="wheel-word" aria-hidden="true"><span data-fit=".97"></span></p>
+    <div class="wheel-disc" aria-hidden="true"></div>
+    <ul class="wheel-li"></ul>
+    <div class="wheel-side"><span class="wheel-price num"></span><a class="link" href="menu.html">See the whole menu</a></div>
+    <h2>Five plates, one fire</h2>
+    <div class="wheel-dots" role="group" aria-label="Choose a plate"></div>
+  </div>
+</section>
+
+<section class="torch" data-torch data-seam="drip" data-tone="dark" data-cursor="Look" aria-label="Spices">
+  <canvas class="torch-gl" aria-hidden="true"></canvas>
+  <img class="torch-still" src="media/img/spice-table.webp" srcset="media/img/spice-table-s.webp 960w, media/img/spice-table.webp 2000w" sizes="100vw" alt="Whole and ground spices laid out on a black table: cloves, dried chillies, bay, turmeric, cumin, cardamom and curry leaves" loading=lazy decoding="async">
+  <ul class="torch-tags" aria-hidden="true"></ul>
+  <h2 data-lines>Hold a match to the masala</h2>
+  <p class="torch-say" data-rise>We grind every Monday. By Sunday the kitchen has run out and the street smells wonderful again.</p>
+</section>
+
+<section class="gr spice" data-spice data-tone="light" aria-label="What the spice is for">
+  <div class="gr-stage"><canvas aria-hidden="true"></canvas>
+    <ul class="gr-list">
+      <li><h2>Then we throw it about</h2><p>Push the spice around. Everybody does.</p></li>
+      <li><h3>Red, for the slow burn</h3><p>Four chillies. One for colour, two for heat and one because grandmother said so.</p></li>
+      <li><h3>Gold, for the fish</h3><p>Turmeric first, then salt, then an hour of being left alone.</p></li>
+      <li><h3>Smoke, for everything else</h3><p>It goes on the coals at the last minute, and the whole room turns round.</p></li>
+      <li><h3>That is the recipe</h3><p>The rest is wood and patience.</p><a class="btn btn-ink" href="menu.html" data-mag><span>Read the menu</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="rooms" data-rooms data-tone="dark" aria-label="Rooms">
+  <div class="rooms-stage">
+    <canvas class="rooms-gl" aria-hidden="true"></canvas><div class="rooms-still" aria-hidden="true"></div>
+    <h2>Four ways to sit</h2>
+    <div class="rooms-in"><ul class="rooms-list"></ul><ul class="rooms-text"></ul></div>
+  </div>
+</section>
+
+<section class="after" data-tone="dark">
+  <div class="after-pic" data-smoke="smoke-cloche" data-src-x=".50" data-src-y=".46"><canvas aria-hidden="true"></canvas><img class="" src="media/img/smoke-cloche.webp" srcset="media/img/smoke-cloche-s.webp 960w, media/img/smoke-cloche.webp 2000w" sizes="100vw" alt="Smoke pours from a small barrel as it is lifted off a glass of whisky" loading=lazy decoding="async"></div>
+  <div class="after-text"><h2 data-lines>The bar smells like a campfire</h2><p data-rise>Ten drinks, from bright to smoky. One of them arrives under a barrel. Wave at the smoke, it moves.</p><a class="btn" href="bar.html" data-rise data-mag><span>Choose a drink by mood</span></a></div>
+</section>
+
+<section class="cut" data-cut data-tone="dark" aria-label="Short rib">
+  <div class="cut-stage">
+    <div class="cut-under"><span class="cut-plate"><img src="media/img/plate-rib.webp" alt="Short rib with carrots and bone gravy on a white plate" loading="lazy" decoding="async"></span><div class="cut-done"><h2>Nine hours, then ninety seconds</h2><p>Short rib, carrots, bone gravy. You did the last bit yourself.</p><div class="cut-b"><a class="btn btn-fill" href="reserve.html"><span>Reserve a table</span></a><button class="btn" type="button" data-again><span>Cut it again</span></button></div></div></div>
+    <canvas aria-hidden="true"></canvas>
+    <div class="cut-ui"><p class="cut-hint" aria-live="polite">Swipe to cut</p><button class="btn" type="button" data-slash><span>Cut for me</span></button></div>
+  </div>
+</section>
+
+<section class="curve" data-curve data-tone="dark" aria-label="Tasting menu">
+  <div class="curve-head"><h2 data-lines>Seven courses, seven temperatures</h2><div><p data-rise>The tasting menu starts at 28 degrees, climbs to 480 and finishes with something frozen.</p><a class="link" href="tasting.html" data-rise>See the tasting menu</a></div></div>
+  <div class="curve-box"><svg viewBox="0 0 1000 400" preserveAspectRatio="none" aria-hidden="true"></svg></div>
+</section>
+
+<section class="pass" data-pass data-tone="dark" aria-label="On the pass">
+  <h2 data-lines>Tickets up</h2><div class="ord-bar" aria-hidden="true"></div><div class="ord-rail"></div>
+</section>
+
+<section class="tonight" data-tonight data-tone="light">
+  <h2 data-lines>Tonight</h2>
+  <div class="tonight-row"><p data-rise data-say-now></p><div class="times" data-times data-rise></div></div>
+</section>
+</main>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/SplitText.min.js"></script>
+<script src="vendor/CustomEase.min.js"></script>
+<script src="vendor/Draggable.min.js"></script>
+<script src="vendor/InertiaPlugin.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="brand.js"></script>
+<script src="content.js"></script>
+<script src="js/fire.js"></script>
+<script src="js/site.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/motion.js"></script>
+<script src="js/scenes.js"></script>
+<script src="js/pages.js"></script>
+<script src="js/reserve.js"></script>
+<script src="js/studio.js"></script>
+<script>App.boot();</script>
+</body>
+</html>

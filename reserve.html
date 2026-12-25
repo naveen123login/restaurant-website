@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Reserve at Kanal</title>
+<meta name="claude:search" content="Restaurant table reservation page with a floor plan">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Choose your guests, day, time and the exact table you want to sit at.">
+<meta name="theme-color" content="#3A0A14">
+<link rel="icon" href="media/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/imbue.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<script>(function(h){h.classList.add('js');try{if(sessionStorage.getItem('covered'))h.classList.add('is-covered')}catch(e){}})(document.documentElement)</script>
+</head>
+<body>
+<div id="splash" aria-hidden="true"></div>
+<noscript><style>#splash{display:none}</style><p class="noscript">Please turn on JavaScript to see this site with film, booking and motion. You can also call us or write to us at any time.</p></noscript>
+<main data-page="reserve" data-start="dark">
+<section class="rsv on-dark" data-tone="dark"><div class="rsv-m"><h1 class="rsv-h" data-title>Reserve</h1><ol class="steps" data-steps aria-label="Steps"></ol><div class="rsv-b" data-body></div></div><aside class="tick" aria-label="Your booking so far"><div class="ord-rail"></div><div class="tick-p" data-tick></div></aside></section>
+</main>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/SplitText.min.js"></script>
+<script src="vendor/CustomEase.min.js"></script>
+<script src="vendor/Draggable.min.js"></script>
+<script src="vendor/InertiaPlugin.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="brand.js"></script>
+<script src="content.js"></script>
+<script src="js/fire.js"></script>
+<script src="js/site.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/motion.js"></script>
+<script src="js/scenes.js"></script>
+<script src="js/pages.js"></script>
+<script src="js/reserve.js"></script>
+<script src="js/studio.js"></script>
+<script>App.boot();</script>
+</body>
+</html>

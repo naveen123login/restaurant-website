@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Visit Kanal</title>
+<meta name="claude:search" content="Restaurant opening hours, map and contact page">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Opening hours, address, how to get here and the questions people ask.">
+<meta name="theme-color" content="#3A0A14">
+<link rel="icon" href="media/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/imbue.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<script>(function(h){h.classList.add('js');try{if(sessionStorage.getItem('covered'))h.classList.add('is-covered')}catch(e){}})(document.documentElement)</script>
+</head>
+<body>
+<div id="splash" aria-hidden="true"></div>
+<noscript><style>#splash{display:none}</style><p class="noscript">Please turn on JavaScript to see this site with film, booking and motion. You can also call us or write to us at any time.</p></noscript>
+<main data-page="visit" data-start="dark">
+<section class="top" data-hero data-tone="dark"><div class="top-media" data-glow="street" data-fk=".12" data-spark="0" data-hx=".25" data-hy=".85"><canvas aria-hidden="true"></canvas><img class="" src="media/img/street.webp" srcset="media/img/street-s.webp 960w, media/img/street.webp 2000w" sizes="100vw" alt="Looking in from the street at night: people eating under warm lamps" fetchpriority=high decoding="async"></div>
+  <div class="top-copy"><h1 class="top-h" data-title>Visit</h1><p class="top-p">Look for the chimney. If you smell mango wood, you have gone one street too far.</p></div></section>
+<section class="when" data-tone="light"><div><h2 data-lines>When</h2><p class="when-now dot" data-open></p></div><ul class="hours"></ul></section>
+<section class="map" data-map data-tone="dark"><svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A simple street map. The route walks from the metro station, past the temple tank, to the restaurant">
+<g class="road" stroke-width="3"><path d="M-20 210 Q420 190 820 240 T1640 200"/><path d="M-20 420 Q500 400 900 440 T1640 410"/><path d="M-20 640 Q400 660 860 630 T1640 660"/><path d="M-20 820 Q600 800 1640 850"/><path d="M200 -20 Q230 400 190 920"/><path d="M470 -20 Q450 420 500 920"/><path d="M760 -20 Q790 460 750 920"/><path d="M1330 -20 Q1310 460 1370 920"/><path d="M1520 -20 Q1500 460 1540 920"/></g>
+<g class="road" stroke-width="13"><path d="M-20 530 Q560 500 1000 540 T1640 520"/><path d="M1060 -20 Q1040 440 1100 920"/></g>
+<g class="road" stroke-width="1.6"><path d="M330 -20 V920 M620 -20 V920 M900 -20 V920 M1200 -20 V920 M1430 -20 V920 M-20 100 H1640 M-20 310 H1640 M-20 740 H1640"/></g>
+<g fill="none" stroke="var(--soft)" stroke-width="2"><rect x="800" y="284" width="196" height="128"/><rect x="822" y="304" width="152" height="88"/><rect x="844" y="322" width="108" height="52"/></g><text x="898" y="438" text-anchor="middle">Temple tank</text>
+<path class="rt" d="M764 700 Q756 610 764 527 Q900 530 1064 540 Q1052 420 1056 316 Q1120 310 1196 311"/>
+<g class="stn"><circle cx="764" cy="700" r="17" fill="var(--paper)"/><path d="M757 706 v-12 l7 7 7 -7 v12" fill="none" stroke="var(--night)" stroke-width="2.6"/></g><text x="792" y="706">Metro, exit B</text>
+<g class="here"><circle class="hal" cx="1196" cy="311" r="70" fill="var(--accent)" opacity=".2"/><circle cx="1196" cy="311" r="13" fill="var(--accent)"/></g><text x="1222" y="306" class="here-n" style="font:350 44px var(--display)"></text></svg><div class="map-t"><h2 data-lines>Eight minutes on foot</h2><p data-rise>From the metro, walk past the temple tank and turn left at the flower sellers. There is a valet from 18:30.</p></div></section>
+<section class="reach" data-tone="light"><div class="reach-l"><h2 data-lines>Talk to us</h2><p data-rise>The phone sits next to the fire. If it sounds like a storm, that is only dinner.</p><dl class="reach-dl"><div><dt>Call</dt><dd><a data-tel href="#"></a></dd></div><div><dt>WhatsApp</dt><dd><a data-wa href="#">Send a message</a></dd></div><div><dt>Email</dt><dd><a data-mail href="#"></a></dd></div><div><dt>Address</dt><dd data-b="contact.address"></dd></div></dl></div>
+ <form class="form" novalidate data-form="visit"><p class="f"><label for="v-name">Your name</label><input id="v-name" name="name" autocomplete="name" required></p><p class="f"><label for="v-email">Email</label><input id="v-email" name="email" type="email" autocomplete="email" required></p><p class="f"><label for="v-about">It is about</label><select id="v-about" name="about"><option>A table</option><option>A gift card</option><option>A lost umbrella</option><option>Work with us</option><option>Something else</option></select></p><p class="f"><label for="v-msg">Your message</label><textarea id="v-msg" name="message" rows="4" required></textarea></p><button class="btn btn-ink" type="submit"><span>Prepare message</span></button><div class="form-out" role="status"></div></form></section>
+<section class="faq" data-tone="light"><h2 data-lines>People often ask</h2><div data-faq></div></section>
+</main>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/SplitText.min.js"></script>
+<script src="vendor/CustomEase.min.js"></script>
+<script src="vendor/Draggable.min.js"></script>
+<script src="vendor/InertiaPlugin.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="brand.js"></script>
+<script src="content.js"></script>
+<script src="js/fire.js"></script>
+<script src="js/site.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/motion.js"></script>
+<script src="js/scenes.js"></script>
+<script src="js/pages.js"></script>
+<script src="js/reserve.js"></script>
+<script src="js/studio.js"></script>
+<script>App.boot();</script>
+</body>
+</html>

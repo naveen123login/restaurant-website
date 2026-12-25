@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kanal menu</title>
+<meta name="claude:search" content="Restaurant menu page">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="The menu: smoke, ash, coals, the clay oven, rice, bread and sweet things. Filter by what you eat.">
+<meta name="theme-color" content="#3A0A14">
+<link rel="icon" href="media/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/imbue.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<script>(function(h){h.classList.add('js');try{if(sessionStorage.getItem('covered'))h.classList.add('is-covered')}catch(e){}})(document.documentElement)</script>
+</head>
+<body>
+<div id="splash" aria-hidden="true"></div>
+<noscript><style>#splash{display:none}</style><p class="noscript">Please turn on JavaScript to see this site with film, booking and motion. You can also call us or write to us at any time.</p></noscript>
+<main data-page="menu" data-start="light">
+<div class="card" data-tone="light">
+  <div class="card-top"><h1 class="top-h" data-title>Menu</h1><p class="top-p">Sorted by what the fire does. Green squares are vegetarian. Flames are for heat, three is a warning.</p></div>
+  <div class="card-tools"><div class="tabs" role="group" aria-label="Show"></div></div>
+  <div class="card-grid"><nav class="card-nav" aria-label="Parts of the menu"></nav><div class="card-list"></div></div>
+  <p class="card-note" data-b="menuNote"></p>
+  <div class="card-end"><a class="btn btn-ink" href="reserve.html" data-mag><span>Reserve a table</span></a><a class="btn" href="tasting.html"><span>See the tasting menu</span></a></div>
+</div>
+<div class="float" aria-hidden="true"><span class="plate"><img alt=""></span></div>
+</main>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/SplitText.min.js"></script>
+<script src="vendor/CustomEase.min.js"></script>
+<script src="vendor/Draggable.min.js"></script>
+<script src="vendor/InertiaPlugin.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="brand.js"></script>
+<script src="content.js"></script>
+<script src="js/fire.js"></script>
+<script src="js/site.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/motion.js"></script>
+<script src="js/scenes.js"></script>
+<script src="js/pages.js"></script>
+<script src="js/reserve.js"></script>
+<script src="js/studio.js"></script>
+<script>App.boot();</script>
+</body>
+</html>
